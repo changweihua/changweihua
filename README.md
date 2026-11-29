@@ -43,32 +43,32 @@ Other                  6 hrs 22 mins         🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜
 ![](./profile-3d-contrib/profile-south-season-animate.svg)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C135%20hrs%2019%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C139%20hrs%2054%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-414%20hrs%2019%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-416%20hrs%2049%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-12-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-10-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-34.85%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-34.51%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     4724 commits        █████████░░░░░░░░░░░░░░░░   37.24 % 
-🌆 白天                     5076 commits        ██████████░░░░░░░░░░░░░░░   40.02 % 
-🌃 傍晚                     2665 commits        █████░░░░░░░░░░░░░░░░░░░░   21.01 % 
-🌙 晚上                     220 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+🌞 早晨                     4748 commits        █████████░░░░░░░░░░░░░░░░   37.13 % 
+🌆 白天                     5130 commits        ██████████░░░░░░░░░░░░░░░   40.12 % 
+🌃 傍晚                     2683 commits        █████░░░░░░░░░░░░░░░░░░░░   20.98 % 
+🌙 晚上                     227 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.78 % 
 ```
 📅 **星期二 时的我最有干劲** 
 
 ```text
-星期一                      1933 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-星期二                      2181 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.19 % 
-星期三                      2158 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.01 % 
-星期四                      2005 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.81 % 
-星期五                      2083 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.42 % 
-星期六                      1252 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
-星期日                      1073 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.46 % 
+星期一                      1944 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
+星期二                      2211 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
+星期三                      2183 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.07 % 
+星期四                      2025 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
+星期五                      2096 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
+星期六                      1255 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.81 % 
+星期日                      1074 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
 ```
 
 
@@ -78,36 +78,36 @@ Other                  6 hrs 22 mins         🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Java                     8 hrs 29 mins       ███████░░░░░░░░░░░░░░░░░░   29.61 % 
-Other                    5 hrs 47 mins       █████░░░░░░░░░░░░░░░░░░░░   20.18 % 
-Markdown                 3 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.51 % 
-C#                       2 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.86 % 
-XML                      1 hr 52 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.52 % 
+Java                     6 hrs 34 mins       ██████░░░░░░░░░░░░░░░░░░░   24.69 % 
+Other                    5 hrs 47 mins       █████░░░░░░░░░░░░░░░░░░░░   21.75 % 
+Markdown                 3 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+C#                       2 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.55 % 
+XML                      1 hr 43 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.51 % 
 
 🔥 编辑器: 
-Android Studio           11 hrs 51 mins      ██████████░░░░░░░░░░░░░░░   41.33 % 
-VS Code                  9 hrs 8 mins        ████████░░░░░░░░░░░░░░░░░   31.89 % 
-Visual Studio            5 hrs 7 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.87 % 
-Opencode Cli             1 hr 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
-OpenCode                 56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
+Android Studio           9 hrs 46 mins       █████████░░░░░░░░░░░░░░░░   36.76 % 
+VS Code                  9 hrs 8 mins        █████████░░░░░░░░░░░░░░░░   34.38 % 
+Visual Studio            5 hrs 7 mins        █████░░░░░░░░░░░░░░░░░░░░   19.26 % 
+Opencode Cli             1 hr 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
+OpenCode                 56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 % 
 
 🐱‍💻 项目: 
-quiz                     9 hrs 41 mins       ████████░░░░░░░░░░░░░░░░░   33.79 % 
-rfidTrack                9 hrs 32 mins       ████████░░░░░░░░░░░░░░░░░   33.25 % 
-TourGroupService         4 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.90 % 
-changweihua.github.io    3 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.69 % 
-WorkPulse                38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
+quiz                     9 hrs 41 mins       █████████░░░░░░░░░░░░░░░░   36.42 % 
+rfidTrack                7 hrs 27 mins       ███████░░░░░░░░░░░░░░░░░░   28.04 % 
+TourGroupService         4 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.06 % 
+changweihua.github.io    3 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
+WorkPulse                38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
 
 💻 操作系统: 
-Windows                  28 hrs 40 mins      █████████████████████████   100.00 % 
+Windows                  26 hrs 36 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 41 mins (47.71%)
+⏱ AI Coding Time: 13 hrs 41 mins (51.43%)
 
-✍️ 27,766 lines written by AI, 2,381 lines written by hand (92.1% AI-written)
+✍️ 27,766 lines written by AI, 2,379 lines written by hand (92.11% AI-written)
 
 🔤 8,287,318 Input Tokens, 1,951,268 Output Tokens
 
@@ -120,7 +120,7 @@ MiMo                     0 lines             ░░░░░░░░░░░�
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 92.1% of written lines came from AI
+🤖 AI-Driven — 92.11% of written lines came from AI
 📝 Concise Prompter — average 111 characters per prompt
 🔁 Iterative Prompter — average 7 prompts per session
 🚀 High AI Trust — 8.46% of changed lines were hand-edited
