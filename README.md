@@ -43,9 +43,9 @@ JSON                   8 hrs 43 mins         🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜
 ![](./profile-3d-contrib/profile-south-season-animate.svg)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C154%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C157%20hrs%203%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-474%20hrs%209%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-481%20hrs%2012%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-5-blue?style=flat)
 
@@ -54,21 +54,21 @@ JSON                   8 hrs 43 mins         🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     4781 commits        █████████░░░░░░░░░░░░░░░░   37.26 % 
-🌆 白天                     5147 commits        ██████████░░░░░░░░░░░░░░░   40.11 % 
-🌃 傍晚                     2681 commits        █████░░░░░░░░░░░░░░░░░░░░   20.89 % 
-🌙 晚上                     224 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
+🌞 早晨                     4781 commits        █████████░░░░░░░░░░░░░░░░   37.24 % 
+🌆 白天                     5148 commits        ██████████░░░░░░░░░░░░░░░   40.10 % 
+🌃 傍晚                     2684 commits        █████░░░░░░░░░░░░░░░░░░░░   20.91 % 
+🌙 晚上                     224 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
 ```
 📅 **星期二 时的我最有干劲** 
 
 ```text
 星期一                      1956 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-星期二                      2230 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.38 % 
+星期二                      2230 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.37 % 
 星期三                      2183 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.01 % 
-星期四                      2022 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.76 % 
-星期五                      2104 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.40 % 
-星期六                      1259 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.81 % 
-星期日                      1079 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
+星期四                      2022 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
+星期五                      2104 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
+星期六                      1262 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.83 % 
+星期日                      1080 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.41 % 
 ```
 
 
