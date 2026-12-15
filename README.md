@@ -49,26 +49,26 @@ Kotlin                 6 hrs 52 mins         🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜
 
 ![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-6-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-34.75%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-34.81%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     4717 commits        █████████░░░░░░░░░░░░░░░░   37.91 % 
-🌆 白天                     4898 commits        ██████████░░░░░░░░░░░░░░░   39.36 % 
-🌃 傍晚                     2602 commits        █████░░░░░░░░░░░░░░░░░░░░   20.91 % 
-🌙 晚上                     226 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
+🌞 早晨                     4782 commits        █████████░░░░░░░░░░░░░░░░   37.24 % 
+🌆 白天                     5149 commits        ██████████░░░░░░░░░░░░░░░   40.10 % 
+🌃 傍晚                     2687 commits        █████░░░░░░░░░░░░░░░░░░░░   20.92 % 
+🌙 晚上                     224 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
 ```
 📅 **星期二 时的我最有干劲** 
 
 ```text
-星期一                      1870 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.03 % 
-星期二                      2152 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
-星期三                      2114 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
-星期四                      1952 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
-星期五                      2025 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.27 % 
-星期六                      1248 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.03 % 
-星期日                      1082 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
+星期一                      1959 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
+星期二                      2235 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.40 % 
+星期三                      2181 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.98 % 
+星期四                      2021 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
+星期五                      2102 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
+星期六                      1261 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
+星期日                      1083 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
 ```
 
 
@@ -78,39 +78,39 @@ Kotlin                 6 hrs 52 mins         🟩🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    27 hrs 2 mins       █████████████████████░░░░   84.53 % 
-Markdown                 4 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.21 % 
-Java                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
-Kotlin                   11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
-Binary                   9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.51 % 
+Other                    22 hrs 45 mins      ████████████████████░░░░░   80.32 % 
+Markdown                 4 hrs 39 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.46 % 
+Java                     23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.37 % 
+Kotlin                   11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.68 % 
+Binary                   9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
 
 🔥 编辑器: 
-Opencode Cli             21 hrs 11 mins      █████████████████░░░░░░░░   66.24 % 
-Android Studio           6 hrs 58 mins       █████░░░░░░░░░░░░░░░░░░░░   21.79 % 
-Visual Studio            2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.23 % 
-VS Code                  1 hr 31 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
+Opencode Cli             17 hrs 43 mins      ████████████████░░░░░░░░░   62.55 % 
+Android Studio           6 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   22.54 % 
+Visual Studio            2 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
+VS Code                  1 hr 27 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
 
 🐱‍💻 项目: 
-JotMe                    27 hrs 31 mins      ██████████████████████░░░   86.05 % 
-quiz                     2 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
-FrontendSimulator        1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
-rfidTrack                25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
-DeepSeekSolution         14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
+JotMe                    22 hrs 59 mins      ████████████████████░░░░░   81.11 % 
+quiz                     2 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.02 % 
+FrontendSimulator        1 hr 23 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
+rfidTrack                36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
+JotMe-agent-size         25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
 
 💻 操作系统: 
-Windows                  31 hrs 59 mins      █████████████████████████   100.00 % 
+Windows                  28 hrs 20 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 31 hrs 41 mins (99.09%)
+⏱ AI Coding Time: 27 hrs 52 mins (98.32%)
 
 ✍️ 0 lines written by AI, 60 lines written by hand (0.0% AI-written)
 
-🔤 18,334,451 Input Tokens, 2,415,812 Output Tokens
+🔤 13,733,319 Input Tokens, 2,043,788 Output Tokens
 
-💵 $1037.06 Estimated AI Cost This Week
+💵 $931.90 Estimated AI Cost This Week
 
 🧠 19 AI Sessions, 102 AI Prompts
 
@@ -119,7 +119,7 @@ MiMo                     0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 227 characters per prompt
+📝 Concise Prompter — average 225 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
