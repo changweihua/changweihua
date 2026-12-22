@@ -49,26 +49,26 @@ C#                     2 hrs 48 mins         🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 
 ![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-8-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-30.54%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-34.87%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     4655 commits        █████████░░░░░░░░░░░░░░░░   37.63 % 
-🌆 白天                     4834 commits        ██████████░░░░░░░░░░░░░░░   39.08 % 
-🌃 傍晚                     2655 commits        █████░░░░░░░░░░░░░░░░░░░░   21.46 % 
-🌙 晚上                     226 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
+🌞 早晨                     4807 commits        █████████░░░░░░░░░░░░░░░░   37.29 % 
+🌆 白天                     5165 commits        ██████████░░░░░░░░░░░░░░░   40.07 % 
+🌃 傍晚                     2692 commits        █████░░░░░░░░░░░░░░░░░░░░   20.88 % 
+🌙 晚上                     226 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
 ```
-📅 **星期三 时的我最有干劲** 
+📅 **星期二 时的我最有干劲** 
 
 ```text
-星期一                      1856 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
-星期二                      2080 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.81 % 
-星期三                      2109 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.05 % 
-星期四                      1932 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
-星期五                      2048 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.56 % 
-星期六                      1263 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
-星期日                      1082 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.75 % 
+星期一                      1969 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
+星期二                      2239 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.37 % 
+星期三                      2190 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.99 % 
+星期四                      2034 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.78 % 
+星期五                      2105 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.33 % 
+星期六                      1266 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
+星期日                      1087 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
 ```
 
 
@@ -78,49 +78,48 @@ C#                     2 hrs 48 mins         🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    11 hrs 2 mins       ████████████████████░░░░░   80.21 % 
-Java                     1 hr 34 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
-XML                      34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
-Kotlin                   33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.11 % 
-Gradle                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Other                    13 hrs 57 mins      █████████████████████░░░░   82.01 % 
+Java                     1 hr 35 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
+XML                      46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
+Kotlin                   38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 % 
+JSON                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
 
 🔥 编辑器: 
-Android Studio           9 hrs 8 mins        █████████████████░░░░░░░░   66.36 % 
-Opencode Cli             4 hrs               ███████░░░░░░░░░░░░░░░░░░   29.06 % 
-Visual Studio            26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
-IntelliJ IDEA            5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
-VS Code                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+Android Studio           12 hrs 34 mins      ██████████████████░░░░░░░   73.86 % 
+Opencode Cli             3 hrs 21 mins       █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
+VS Code                  50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.99 % 
+Visual Studio            7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
+IntelliJ IDEA            5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
 
 🐱‍💻 项目: 
-JotMe                    10 hrs 14 mins      ███████████████████░░░░░░   74.37 % 
-rfidTrack                2 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   19.54 % 
-quiz                     27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
-JotMe-agent-size         23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
-DeepSeekSolution         0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+JotMe                    13 hrs 32 mins      ████████████████████░░░░░   79.55 % 
+rfidTrack                2 hrs 59 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.58 % 
+quiz                     27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
+changweihua.github.io    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
 
 💻 操作系统: 
-Windows                  13 hrs 45 mins      █████████████████████████   100.00 % 
+Windows                  17 hrs 1 min        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 37 mins (91.71%)
+⏱ AI Coding Time: 16 hrs (94.06%)
 
 ✍️ 0 lines written by AI, 43 lines written by hand (0.0% AI-written)
 
-🔤 7,725,784 Input Tokens, 1,368,474 Output Tokens
+🔤 8,401,647 Input Tokens, 1,657,441 Output Tokens
 
-💵 $502.13 Estimated AI Cost This Week
+💵 $540.85 Estimated AI Cost This Week
 
-🧠 28 AI Sessions, 79 AI Prompts
+🧠 31 AI Sessions, 84 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 MiMo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 278 characters per prompt
+📝 Concise Prompter — average 336 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
