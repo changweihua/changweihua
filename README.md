@@ -43,9 +43,9 @@ XML                    2 hrs 48 mins         🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 ![](./profile-3d-contrib/profile-south-season-animate.svg)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C160%20hrs%2024%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C160%20hrs%2040%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-502%20hrs%207%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-504%20hrs%2026%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-8-blue?style=flat)
 
@@ -54,21 +54,21 @@ XML                    2 hrs 48 mins         🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     4801 commits        █████████░░░░░░░░░░░░░░░░   37.32 % 
-🌆 白天                     5149 commits        ██████████░░░░░░░░░░░░░░░   40.03 % 
-🌃 傍晚                     2688 commits        █████░░░░░░░░░░░░░░░░░░░░   20.90 % 
+🌞 早晨                     4799 commits        █████████░░░░░░░░░░░░░░░░   37.28 % 
+🌆 白天                     5159 commits        ██████████░░░░░░░░░░░░░░░   40.07 % 
+🌃 傍晚                     2690 commits        █████░░░░░░░░░░░░░░░░░░░░   20.89 % 
 🌙 晚上                     226 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
 ```
 📅 **星期二 时的我最有干劲** 
 
 ```text
-星期一                      1961 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
-星期二                      2237 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
-星期三                      2183 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.97 % 
-星期四                      2026 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
-星期五                      2104 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
-星期六                      1266 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.84 % 
-星期日                      1087 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
+星期一                      1967 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.28 % 
+星期二                      2228 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
+星期三                      2207 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.14 % 
+星期四                      2022 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.71 % 
+星期五                      2099 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.30 % 
+星期六                      1264 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
+星期日                      1087 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
 ```
 
 
@@ -78,46 +78,49 @@ XML                    2 hrs 48 mins         🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    15 hrs 32 mins      █████████████████████░░░░   84.91 % 
-Java                     1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.07 % 
-Kotlin                   35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
-XML                      25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
-JSON                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
+Other                    19 hrs 35 mins      ██████████████████████░░░   88.65 % 
+Java                     50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
+Kotlin                   38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.93 % 
+XML                      30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+JSON                     15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
 
 🔥 编辑器: 
-Android Studio           12 hrs 54 mins      ██████████████████░░░░░░░   70.55 % 
-VS Code                  2 hrs 49 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.39 % 
-Opencode Cli             2 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
-OpenCode                 5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
+Android Studio           11 hrs 22 mins      █████████████░░░░░░░░░░░░   51.47 % 
+Opencode Cli             6 hrs 58 mins       ████████░░░░░░░░░░░░░░░░░   31.53 % 
+VS Code                  3 hrs 23 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.38 % 
+Visual Studio            16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
+OpenCode                 5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
 
 🐱‍💻 项目: 
-JotMe                    15 hrs 32 mins      █████████████████████░░░░   84.91 % 
-rfidTrack                2 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
-changweihua.github.io    15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
+JotMe                    17 hrs 29 mins      ████████████████████░░░░░   79.11 % 
+quiz                     2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+rfidTrack                1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
+changweihua.github.io    26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
+DeepSeekSolution         7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
 
 💻 操作系统: 
-Windows                  18 hrs 17 mins      █████████████████████████   100.00 % 
+Windows                  22 hrs 6 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 hrs 30 mins (95.64%)
+⏱ AI Coding Time: 21 hrs 22 mins (96.67%)
 
-✍️ 0 lines written by AI, 40 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 79 lines written by hand (0.0% AI-written)
 
-🔤 7,607,013 Input Tokens, 1,758,766 Output Tokens
+🔤 8,903,654 Input Tokens, 2,127,572 Output Tokens
 
-💵 $789.77 Estimated AI Cost This Week
+💵 $766.45 Estimated AI Cost This Week
 
-🧠 29 AI Sessions, 107 AI Prompts
+🧠 35 AI Sessions, 124 AI Prompts
 
 MiMo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 265 characters per prompt
+📝 Concise Prompter — average 232 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
