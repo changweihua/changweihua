@@ -47,27 +47,27 @@ Kotlin                 2 hrs 37 mins         🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-523%20hrs%2057%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-8-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/%E8%B5%84%E6%96%99%E9%A1%B5%E6%B5%8F%E8%A7%88%E6%AC%A1%E6%95%B0-7-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-35.44%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-34.95%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     4864 commits        █████████░░░░░░░░░░░░░░░░   37.19 % 
-🌆 白天                     5252 commits        ██████████░░░░░░░░░░░░░░░   40.16 % 
-🌃 傍晚                     2729 commits        █████░░░░░░░░░░░░░░░░░░░░   20.87 % 
+🌞 早晨                     4867 commits        █████████░░░░░░░░░░░░░░░░   37.19 % 
+🌆 白天                     5258 commits        ██████████░░░░░░░░░░░░░░░   40.17 % 
+🌃 傍晚                     2729 commits        █████░░░░░░░░░░░░░░░░░░░░   20.85 % 
 🌙 晚上                     234 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
 ```
 📅 **星期二 时的我最有干劲** 
 
 ```text
-星期一                      1982 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.15 % 
-星期二                      2267 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.33 % 
-星期三                      2237 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.10 % 
-星期四                      2105 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.09 % 
-星期五                      2124 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.24 % 
-星期六                      1270 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.71 % 
+星期一                      1991 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.21 % 
+星期二                      2268 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.33 % 
+星期三                      2237 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.09 % 
+星期四                      2105 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
+星期五                      2123 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
+星期六                      1270 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.70 % 
 星期日                      1094 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 % 
 ```
 
@@ -78,50 +78,50 @@ Kotlin                 2 hrs 37 mins         🟨⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜�
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    24 hrs 32 mins      ████████████████████░░░░░   78.52 % 
-Kotlin                   1 hr 38 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.25 % 
-Markdown                 1 hr 31 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 % 
-XML                      57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
-Java                     52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
+Other                    23 hrs 19 mins      ████████████████████░░░░░   79.10 % 
+Kotlin                   1 hr 36 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
+Markdown                 1 hr 31 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
+XML                      44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
+Groovy                   42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
 
 🔥 编辑器: 
-Android Studio           14 hrs 38 mins      ████████████░░░░░░░░░░░░░   46.85 % 
-Opencode Cli             11 hrs 29 mins      █████████░░░░░░░░░░░░░░░░   36.78 % 
-VS Code                  4 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.46 % 
-Visual Studio            30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
-OpenCode                 5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
+Opencode Cli             13 hrs 49 mins      ████████████░░░░░░░░░░░░░   46.85 % 
+Android Studio           11 hrs 45 mins      ██████████░░░░░░░░░░░░░░░   39.84 % 
+VS Code                  3 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
+Visual Studio            30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+OpenCode                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 
 🐱‍💻 项目: 
-JotMe                    19 hrs 22 mins      ████████████████░░░░░░░░░   62.01 % 
-quiz                     5 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.55 % 
-rfidTrack                4 hrs 43 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.14 % 
-changweihua.github.io    1 hr 48 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
-DeepSeekSolution         9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+JotMe                    18 hrs 4 mins       ███████████████░░░░░░░░░░   61.28 % 
+quiz                     5 hrs 16 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.87 % 
+rfidTrack                4 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.30 % 
+changweihua.github.io    1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
+DeepSeekSolution         9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
 
 💻 操作系统: 
-Windows                  31 hrs 15 mins      █████████████████████████   100.00 % 
+Windows                  29 hrs 29 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 27 hrs 46 mins (88.88%)
+⏱ AI Coding Time: 26 hrs 4 mins (88.43%)
 
 ✍️ 0 lines written by AI, 1,003 lines written by hand (0.0% AI-written)
 
-🔤 16,310,313 Input Tokens, 3,704,907 Output Tokens
+🔤 17,472,778 Input Tokens, 3,820,751 Output Tokens
 
-💵 $1072.80 Estimated AI Cost This Week
+💵 $1146.76 Estimated AI Cost This Week
 
-🧠 23 AI Sessions, 166 AI Prompts
+🧠 23 AI Sessions, 174 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 MiMo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 55 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
+📝 Concise Prompter — average 18 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
